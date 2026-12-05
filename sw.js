@@ -1,5 +1,5 @@
 /* Moonlight_童話鎮：離線 App Shell 快取 */
-const CACHE_VERSION = 'moonlight-offline-v27';
+const CACHE_VERSION = 'moonlight-offline-v28';
 const APP_SHELL = ['./', './index.html', './IMG_5505.jpeg'];
 const STATIC_HOSTS = new Set([
   'www.gstatic.com',
